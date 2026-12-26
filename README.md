@@ -1,22 +1,25 @@
-# Nexo Studio · landing-skeleton
+# Armador de Skeletons
 
-Skeleton estático en HTML y CSS con cuatro landings nombradas:
+Editor visual estático para dibujar la estructura de una landing antes de escribir el diseño final.
 
-- `Nexo Producto` → `landings/producto.html`
-- `Nexo Servicios` → `landings/servicios.html`
-- `Nexo Evento` → `landings/evento.html`
-- `Nexo Contacto` → `landings/contacto.html`
+## Qué hace
 
-## Uso local
+- Agrega bloques de Header, Hero, Texto, Imagen, Cards, Formulario y Footer.
+- Permite arrastrar cada bloque sobre una grilla de composición.
+- Edita el nombre y las notas de cada bloque desde el inspector.
+- Exporta una base HTML descargable.
+- Copia un prompt para pasar el skeleton a una IA de diseño o código.
+
+## Uso
 
 Abrí `index.html` en el navegador. No requiere instalación ni dependencias.
 
-## Personalización rápida
+## Archivos
 
-1. Cambiá los textos de cada archivo HTML.
-2. Ajustá los colores y el layout en `styles.css`.
-3. Reemplazá `Nexo Studio` por el nombre de tu marca.
+- `index.html` contiene la interfaz del armador.
+- `styles.css` contiene el layout y los estilos.
+- `app.js` contiene el lienzo, el drag and drop y las exportaciones.
 
-## Prompt para una IA de diseño
+## Alcance
 
-> Usá este skeleton como base visual para una web editorial y minimalista llamada Nexo Studio. Conservá cuatro landings separadas para Producto, Servicios, Evento y Contacto. Mantené fondo casi negro, tipografía sans serif grande, acento verde lima, tarjetas con bordes sutiles y diseño responsive. No agregues dependencias ni cambies la jerarquía de contenido. Generá una versión visual lista para convertir a HTML y CSS.
+Es un prototipo simple de composición. Los bloques son referencias visuales y no un editor de diseño terminado. El HTML exportado funciona como base para continuar el desarrollo.
